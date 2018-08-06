@@ -1,4 +1,4 @@
-1. ライブラリ
+## 1. ライブラリ
 
 [NativeBase](https://nativebase.io/)を利用
 
@@ -11,6 +11,7 @@ https://docs.nativebase.io/docs/GetStarted.html
 
 https://qiita.com/yusuke1111/items/c9d11a2a6cc1cefae728
 
-
+カスタマイズは以下の「Setup to theme NativeBase apps」を参考に設定
+（特に今は活用していないですが）
 
 https://docs.nativebase.io/Customize.html#theaming-nb-headref
